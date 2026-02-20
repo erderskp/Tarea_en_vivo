@@ -1,0 +1,14 @@
+C:\Users\erder\Downloads\VSC#\Tarea_6\obj\Debug\net10.0\Tarea_6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\erder\Downloads\VSC#\Tarea_6\obj\Debug\net10.0\Tarea_6.AssemblyInfoInputs.cache
+C:\Users\erder\Downloads\VSC#\Tarea_6\obj\Debug\net10.0\Tarea_6.AssemblyInfo.cs
+C:\Users\erder\Downloads\VSC#\Tarea_6\obj\Debug\net10.0\Tarea_6.csproj.CoreCompileInputs.cache
+C:\Users\erder\Downloads\VSC#\Tarea_6\bin\Debug\net10.0\Tarea_6.exe
+C:\Users\erder\Downloads\VSC#\Tarea_6\bin\Debug\net10.0\Tarea_6.deps.json
+C:\Users\erder\Downloads\VSC#\Tarea_6\bin\Debug\net10.0\Tarea_6.runtimeconfig.json
+C:\Users\erder\Downloads\VSC#\Tarea_6\bin\Debug\net10.0\Tarea_6.dll
+C:\Users\erder\Downloads\VSC#\Tarea_6\bin\Debug\net10.0\Tarea_6.pdb
+C:\Users\erder\Downloads\VSC#\Tarea_6\obj\Debug\net10.0\Tarea_6.dll
+C:\Users\erder\Downloads\VSC#\Tarea_6\obj\Debug\net10.0\refint\Tarea_6.dll
+C:\Users\erder\Downloads\VSC#\Tarea_6\obj\Debug\net10.0\Tarea_6.pdb
+C:\Users\erder\Downloads\VSC#\Tarea_6\obj\Debug\net10.0\Tarea_6.genruntimeconfig.cache
+C:\Users\erder\Downloads\VSC#\Tarea_6\obj\Debug\net10.0\ref\Tarea_6.dll
