@@ -12,3 +12,4 @@ C:\Users\erder\Downloads\VSC#\Tarea_6\obj\Debug\net10.0\refint\Tarea_6.dll
 C:\Users\erder\Downloads\VSC#\Tarea_6\obj\Debug\net10.0\Tarea_6.pdb
 C:\Users\erder\Downloads\VSC#\Tarea_6\obj\Debug\net10.0\Tarea_6.genruntimeconfig.cache
 C:\Users\erder\Downloads\VSC#\Tarea_6\obj\Debug\net10.0\ref\Tarea_6.dll
+C:\Users\erder\Downloads\VSC#\Tarea_6\obj\Debug\net10.0\Tarea_6.sourcelink.json
